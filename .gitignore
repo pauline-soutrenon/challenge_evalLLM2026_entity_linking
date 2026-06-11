@@ -1,0 +1,11 @@
+__pycache__
+data/test_data/*
+!data/test_data/README.md
+data/training_data/*
+!data/training_data/README.md
+data/annotations_guidelines/*
+data_exploration/results/*
+logs/*
+output/*
+.env
+working_lab.ipynb

@@ -1,0 +1,24 @@
+input_file: "data/training_data/train_evalLLM.json"
+output_json: "NER_{DATE}_results_{LABELS_VERSION}.json"
+output_path: "output/NER/"
+ner_model: "fastino/gliner2-base-v1"
+spacy_model: "fr_core_news_sm"
+device: "cpu"
+model_token_limit: 2048
+max_tokens_per_part: 1500
+labels_version: [6]
+labels: {
+  # labels and definitions in english and lowercase
+  6: {"Location": "a named geographical area (continent, country, region, city, neighborhood, street, mountain, river, sea, etc.). These areas are devoid of any specific purpose.","Infectious disease": "infectious diseases in humans, animals, or plants—that is, all diseases caused by the entry of an infectious agent (bacteria, viruses, parasites, prions, or fungi) into an organism.", "Non infectious disease": "diseases affecting humans, animals, or plants, with the exception of infectious diseases.", "Bio toxin": "an organic chemical that is toxic to one or more living species.","Pathogen": "a bacterium, virus, parasite, prion, or fungus that can cause an infectious disease. Generic terms such as “bacteria,” “viruses,” “parasites,” “prions,” “yeast,” “fungi,” etc., used without further specification, are not annotated.", "Pathogen reference to disease": "the name of an infectious disease used to refer to a pathogen. For example, in the sentence “many parasites such as malaria,” the term “malaria” refers to the Plasmodium spp. parasites and should be annotated as “DIS_REF_TO_PATH”.", "Disease reference to pathogen": "the name of a pathogen used to refer to an infectious disease. For example, in the sentence “the number of HIV cases is on the rise,” the term “HIV” is used to refer to a disease—HIV infection—and should be annotated as “PATH_REF_TO_DIS.”"},
+}
+expected_labels_mapping: {
+  6: {
+    "Location": "LOCATION",
+    "Infectious disease": "INF_DISEASE",
+    "Non infectious disease": "NON_INF_DISEASE",
+    "Bio toxin": "BIO_TOXIN",
+    "Pathogen": "PATHOGEN",
+    "Pathogen reference to disease": "PATH_REF_TO_DIS",
+    "Disease reference to pathogen": "DIS_REF_TO_PATH"
+  }
+}

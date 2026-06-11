@@ -1,0 +1,3 @@
+disambig_path: "output/disambig/"
+post_process_output_path: "output/post_process/"
+post_process_output_json: "post_process_{DATE}_results_{LABELS_VERSION}.json"

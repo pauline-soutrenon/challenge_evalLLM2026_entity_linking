@@ -1,0 +1,12 @@
+NER:
+  evaluation:
+    gold_file_path: "data/training_data/train_evalLLM.json"
+    pred_file_path: "output/NER/"
+    path_to_xlsx : "output/NER/{DATE}_NER_evaluation.xlsx"
+  comparison:
+    gold_filename: "data/training_data/train_evalLLM.json"
+    prediction_files_path: "output/NER/"
+    output_excel_filename: "output/NER/{DATE}_{PRED_FILENAME}_NER_comparison.xlsx"
+NEL:
+  gold_filename: "data/training_data/train_evalLLM.json"
+  output_path: "output/post_process/"

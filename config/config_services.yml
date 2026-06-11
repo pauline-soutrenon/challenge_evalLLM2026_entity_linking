@@ -1,0 +1,15 @@
+geonames:
+  url: "http://api.geonames.org/searchJSON"
+  max_rows: 0  # if 0 = get all candidates
+  username: ${GEONAMES_USERNAME}
+mesh:
+  url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+  summary_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+  fetch_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+  db: "mesh"
+  return_mode: "json"
+  retmax: 5
+  time_sleep: 0.5
+hetop:
+  time_sleep: 11
+  attempt: 5

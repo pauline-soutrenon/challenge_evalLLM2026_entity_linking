@@ -1,0 +1,10 @@
+PyYAML==6.0.3
+requests==2.33.1
+gliner2==1.2.5
+pandas==3.0.2
+spacy==3.8.14
+fr_core_news_sm==3.8.0
+python-dotenv==1.2.2
+xlsxwriter==3.2.9
+ollama
+playwright

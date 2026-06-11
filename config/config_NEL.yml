@@ -1,0 +1,12 @@
+NER_path: "data/test_data/"
+NEL_output_path: "output/NEL/"
+NEL_tmp_output_path: "output/NEL/tmp/"
+NEL_output_json: "NEL_{DATE}_results_{LABELS_VERSION}.json"
+batch_save: 20
+service_config:
+  LOCATION:
+    service: "geonames"
+    candidate_key: "geonames_candidates"
+  DEFAULT:
+    service: "mesh"
+    candidate_key: "mesh_candidates"

@@ -1,0 +1,8 @@
+NEL_path: "output/NEL/"
+disambig_output_path: "output/disambig/"
+disambig_tmp_output_path: "output/disambig/tmp/"
+disambig_output_json: "disambig_{DATE}_results_{LABELS_VERSION}.json"
+ollama_model: "mistral:7b"
+prompt: "Tu es un système de désambiguïsation d'entités nommées. Contexte : {TEXT}. Entité à désambiguïser : {ENTITY}. Liste des candidats : {CANDIDATES}. Instructions : Analyse le contexte pour déterminer le bon candidat. Tu dois choisir UNIQUEMENT un id_kb présent dans la liste des candidats. Il est interdit d'inventer un identifiant. Avant de répondre, vérifie que l'identifiant choisi apparaît exactement dans la liste. Si aucun candidat ne correspond, réponds uniquement par : null. Réponse attendue : uniquement l'id_kb exact ou null sans explication, phrase ni ponctuation supplémentaire."
+batch_save: 20
+max_retries: 2
